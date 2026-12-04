@@ -11,9 +11,15 @@ This project analyses a supply chain dataset containing 100 SKUs across cosmetic
 3. How do shipping carriers, transportation modes, and routes compare on cost and delivery time?
 4. Which product categories generate the highest revenue and estimated profit?
 
-Project Preview
+## Project Preview
 
-Power BI dashboard showing inventory risk, supplier quality, logistics performance, and product profitability.
+<p align="center">
+  <img src="images/dashboard_preview.png" alt="Supply Chain & Inventory Operations Power BI Dashboard" width="100%">
+</p>
+
+<p align="center">
+  <em>Power BI dashboard showing inventory risk, supplier quality, logistics performance, and product profitability.</em>
+</p>
 
 Tools & Technologies
 
