@@ -36,8 +36,9 @@ Dataset
 
 The cleaned dataset is saved in dataset/cleaned/. The original raw dataset is excluded from Git by the .gitignore file.
 
-Project Structure
+## Project Structure
 
+```text
 Supply-Chain-Inventory-Analysis/
 ├── Dashboard/
 │   └── Supply_Chain_Inventory_Operations.pbix
@@ -58,6 +59,7 @@ Supply-Chain-Inventory-Analysis/
 │   └── supply_chain_analysis.sql
 ├── .gitignore
 └── README.md
+```
 
 Key Findings
 
